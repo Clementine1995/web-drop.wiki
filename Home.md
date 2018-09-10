@@ -8,7 +8,7 @@
 
 ### CSS
 
-+ [CSS动画](https://github.com/Clementine1995/web-drop/blob/master/front-end/css/CSS%E5%8A%A8%E7%94%BB.md)
++ [CSS动画](https://github.com/Clementine1995/web-drop/wiki/CSS%E5%8A%A8%E7%94%BB)
 
 ### JavaScript
 
