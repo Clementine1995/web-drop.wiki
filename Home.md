@@ -1,0 +1,1 @@
+> struggle for better life
